@@ -2,7 +2,7 @@ name: Send emails daily
 on:
   workflow_dispatch:
   schedule:
-    - cron: '17 0 * * *'
+    - cron: '18 0 * * *'
 
 jobs:
   calculate-and-send:
